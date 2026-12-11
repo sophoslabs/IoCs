@@ -20,7 +20,6 @@ url,http://84.32.70.155:23457/rs_32efff721d97.exe,From Sophos telemetry
 url,2890493ca9311eb0245cc0843fcb9538913933c1,rs_32efff721d97.exe from http://84.32.70.155:23457/rs_32efff721d97.exe
 url,http://84.32.70.155:23457/rs_pool_000.exe,From Sophos telemetry
 sha1,73604c6d530d54b4f509cc99608ec12337713c71,Reverse Socks Proxy downloaded from 84.32.70.155:23457/rs_pool_000.exe
-,2890493ca9311eb0245cc0843fcb9538913933c1,
 url,http://92.44.163.16:80/m51.exe,From Sophos telemetry
 url,http://103.142.212.35/up.bin,From Sophos telemetry
 sha1,65265c8ab2ce937e5d1045c71c209b0a906c9fde,up.bin from http://103.142.212.35/up.bin(also seen as Privcalc.dll)
