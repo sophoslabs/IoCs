@@ -152,3 +152,4 @@ url,https://146.70.147.23:443/download/hello_main.aspx,From Sophos telemetry
 url,http://95.179.136.140:8080/sv1.dat,From Sophos telemetry
 url,https://pay.maria.org.tw/,From Sophos telemetry
 url,http://2.57.122.129:9099/inst<digits>.hta,From Sophos telemetry
+sha1,5abb22bac1acbcfc106038bb3319c70c6b101b4c,l.ps1 from hxxp://64[.]83[.]17[.]253:8000/t1/l.ps1 (decodes d.bin)
