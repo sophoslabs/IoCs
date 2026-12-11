@@ -153,3 +153,5 @@ url,http://95.179.136.140:8080/sv1.dat,From Sophos telemetry
 url,https://pay.maria.org.tw/,From Sophos telemetry
 url,http://2.57.122.129:9099/inst<digits>.hta,From Sophos telemetry
 sha1,5abb22bac1acbcfc106038bb3319c70c6b101b4c,l.ps1 from hxxp://64[.]83[.]17[.]253:8000/t1/l.ps1 (decodes d.bin)
+sha1,53529c98f4595715c94dd62ec929f52e22de9679,"d.bin from hxxp://64[.]83[.]17[.]253:8000/t1/d.bin (decoded by l.ps1). Decrypted ps1: ed719020d35f10c433b17414aee4bc218a398c56. Contains the embedded JSON configuration: {""url"":""hxxp[:]//64[.]83[.]17[.]253:8080/updates/check"",""token"":""[token]"",""key"":""[key]"",""uuid"":""[uuid]"",""interval"":[interval]}"
+sha1,8458f875669146f41ed8d00a8d30f97f594a2b4f,nx.aspx from hxxp://64[.]83[.]17[.]253:8000/nx.aspx
