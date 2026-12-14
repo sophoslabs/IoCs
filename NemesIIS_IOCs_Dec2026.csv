@@ -475,3 +475,54 @@ sha256,ff831846e0d711dd62e52d67d5c227eba485ce13a2ca2e7df43a1afc39830fee,From Sop
 sha256,283ef4e594e3734351c9a194282f0fde0d33f5858d6fb0c540c96a30fa61af9a,From Sophos telemetry
 sha256,06976b61abf2984b2640788c1c97b719aa61cd9db54c8d483356d68d39c82511,From Sophos telemetry
 sha256,8e096c05848226d78dd348d8a8697ac424314fe5428233576eb0cd1a9cb87304,From Sophos telemetry
+url,http://70.34.206.199:8000/w.sharpaspx,From Sophos telemetry
+sha1,e92eaa0a054c540a575341d3b0b11eef37341d19,From Sophos telemetry
+sha1,30108061fffc0e66812d3ee0f77a4e0467b4a613,From Sophos telemetry
+sha1,311607dd16202c9f98ee97c73e3e6013e6c99389,
+sha1,eda71b645654fd16a5609f74d7075c83f9ff7a7b,
+url,http://197.255.224.29:8384/t/7affcb6575471b63b1db9b39d8aae00928004649fd40ebb9d62efaeef8490be1/capability-stage.ps1,From Sophos telemetry
+url,197.255.224.29:8384/u/7affcb6575471b63b1db9b39d8aae00928004649fd40ebb9d62efaeef8490be1/capability.json,
+sha1,b7586d3b4be6091b9a52b315139cd701fa18c1f2,From Sophos telemetry
+filename,cap.run-c7777b71f7b9.ps1,From Sophos telemetry
+sha1,940f473c1f56d62db9c84bbbcbf8fc0b81bf288d,From Sophos telemetry
+url,198.200.58.21/install.ps1,Weaxor ransomware
+url,156.246.93.111/install.ps1,Weaxor ransomware (pattern)
+url,http://91.92.43.233:9091/download/svchost.exe,Weaxor ransomware
+command_line,"HTtp://3024601841:1999/c|ieX""",payload uri
+url,http://180.71.194.241:1999/,
+ip,64.178.113.197,Miner payload
+url,http://64.178.113.197:666/xmrigCCall/jer1.exe,
+sha256,6b3118e9792775dfac3f7d08a7a073abd19437f4b56fb13da4ba5c4f3f16863f,From Sophos telemetry
+sha1,df53d35a967b10db7a4753cbaebec962cf7e6e20,From Sophos telemetry
+sha1,184c24db0ae29cc0411c4e69675a94f40c16c224,From Sophos telemetry
+sha1,6bc06d1109ed380bd6c5d5b3c27ac9484e570ac4,From Sophos telemetry
+url,http://149.104.111.71/nw.exe,From Sophos telemetry
+url,http://2.57.122.129:9099,From Sophos telemetry
+url,https://proudly-navigate-george-beth.trycloudflare.com,
+url,https://crossing-builder-alleged-cornwall.trycloudflare.com/,
+url,https://gotta-nature-unwrap-insert.trycloudflare.com,
+url,https://regulated-plant-curriculum-athens.trycloudflare.com,
+url,https://alphaprod.s3.amazonaws.com/AWS/100__destined_for_your_love_936022961/Chrome-2.exe,
+sha1,a4bcc289ce0d2d5793a6f3790caf9792d1ff6606,unbcl.dll sideload
+sha1,0d6f6b443f110c89179e1378125a8d3338164c62,From Sophos telemetry
+ip_port,208.169.82.141:11000,From Sophos telemetry
+sha1,ecb83f1c8344c460643f6ccb950c4d274afbb0b7,Rust based GodPotato
+sha1,cdb8a5da84d32dae6a2855cb6599e5098971d520,From Sophos telemetry
+sha1,e3fa4abe3f69cadb3613cee815944ffd19751a5b,Payload from Troj/Loader-UJ
+sha256,0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7,Weaxor encryptor (System32\svchost.<5>.exe). Troj/Mallox-F. Troj/Weaxor-A (family)
+sha256,ce86b976ff582588a6f1e87b7f12c250b8952bb1954309a252cb1c1f0dc41d3b,Miner (Incident 1 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+sha256,651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08,.sorry payload.dat (both servers in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+sha1,93b2fbc10a13f1ae7f7d2a7fca187e70ccf5724d,.sorry payload FileEncryptor20.dll (decrypted from payload.dat). Troj/Ransom-HMV
+sha256,5305d8d3ee9aa4b136662a890c3d9b723d5fd35355badb4a32adb7411425cea1,.sorry MSBuild loader project.xml variants. Troj/XML-DF
+sha256,942643275489f23eca31386cdc522f5dc50fba562ff2d1a04b374b04ccf0dcea,
+ip_port,192.163.172.224:36351,Injected-notepad stager C2 (Incident 1 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+ip,193.143.1.163,Weaxor encryptor C2 (Incident 1 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+ip_port,180.71.194.241:1999,Batch-file downloader (Incident 2 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+ip,198.211.104.54,.sorry payload beacon (Incident 2 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+file_path_name,C:\bootmgr.rox,Weaxor
+file_path_name,C:\ProgramData\DeviceHealth_<10 hex>\project.xml,.sorry loader
+file_path_name,C:\ProgramData\DeviceHealth_<10 hex>\payload.dat,.sorry loader
+file_path_name,C:\ProgramData\DeviceHealth_<10 hex>\task.xml,.sorry loader
+file_path_name,C:\ProgramData\DeviceHealth_marker_<10 hex>.txt,.sorry loader marker file
+scheduled_task_path,\Microsoft\Windows\DeviceHealth\D<10 hex>,.sorry persistence
+file_path,C:\ProgramData\.k-<IP>_80\,Miner folder (Incident 1 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware). The IP in the name is the victim's own public address - not threat actor infrastructure. Don't block it
