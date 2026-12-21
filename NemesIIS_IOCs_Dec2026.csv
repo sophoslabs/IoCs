@@ -526,3 +526,5 @@ file_path_name,C:\ProgramData\DeviceHealth_<10 hex>\task.xml,.sorry loader
 file_path_name,C:\ProgramData\DeviceHealth_marker_<10 hex>.txt,.sorry loader marker file
 scheduled_task_path,\Microsoft\Windows\DeviceHealth\D<10 hex>,.sorry persistence
 file_path,C:\ProgramData\.k-<IP>_80\,Miner folder (Incident 1 in https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware). The IP in the name is the victim's own public address - not threat actor infrastructure. Don't block it
+ip,20.97.169.6,NemesIIS (ASP.NET/IIS cookieless session exploitation attempt with VB code injection, identified by the X-NP response header in WAF Cloudflare)
+ip,35.229.75.254,NemesIIS (ASP.NET/IIS cookieless session exploitation attempt with VB code injection, identified by the X-NP response header in WAF Cloudflare)
